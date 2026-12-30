@@ -1,7 +1,7 @@
 
-# Mission Statement Generator using first order Markov Chains. Input used: The mission statements of +100 Tech, NGOs and Consulting firms compiled at a.txt
+# Mission Statement Generator using first order Markov Chains. Input used: The mission statements of +100 Tech, NGOs and Consulting firms compiled in mission_statements.txt
 
-# Examples from a.txt:
+# Examples from mission_statements.txt:
 
 """
 Tumblr
